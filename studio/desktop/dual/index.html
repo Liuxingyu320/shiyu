@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>拾语 · 双开演练</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="/dual.css">
+  </head>
+  <body>
+    <header id="top">
+      <div id="logo"></div><h1>双开演练</h1>
+      <span id="local">仅本机 · 未连接他趣和 Muse</span>
+      <button id="back">返回工作台</button>
+    </header>
+    <section class="summary">
+      <h2>待我核对 <strong id="count" aria-live="polite">0</strong></h2>
+      <p id="flow">自动读取虚构来信　→　独立拟稿　→　逐条确认</p>
+      <span id="total">已模拟发送 0 条</span>
+    </section>
+    <main id="lanes" aria-label="两组独立演练会话"></main>
+    <footer id="bottom">
+      <span id="help">试试「再来一条」。新消息会使上次核对失效。</span>
+      <span id="provider">草稿由本地规则生成，不对外发送。</span>
+    </footer>
+    <dialog id="review" aria-labelledby="reviewTitle">
+      <h2 id="reviewTitle">确认这一条模拟回复</h2>
+      <div id="route"></div>
+      <div class="compare">
+        <p id="originalLabel">对方最新来信</p><blockquote id="original"></blockquote>
+        <p>将写入演练会话的回复</p><blockquote id="final"></blockquote>
+      </div>
+      <label id="ackLabel"><input type="checkbox" id="ack">我已核对账号、收件人和回复</label>
+      <div id="reviewBottom">
+        <span id="left"></span>
+        <button id="cancel" class="btn outlined" autofocus>返回修改</button>
+        <button id="approve" class="btn primary" disabled>确认模拟发送</button>
+      </div>
+    </dialog>
+    <script type="module" src="/dual.mjs"></script>
+  </body>
+</html>

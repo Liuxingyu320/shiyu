@@ -1,0 +1,20 @@
+plugins { id 'com.android.application' version '8.13.0' }
+
+def scenarioAssets = layout.buildDirectory.dir("generated/trial-assets")
+def syncScenarios = tasks.register("syncScenarios", Sync) {
+    from("../desktop/dual/scenarios.json")
+    into(scenarioAssets)
+}
+android {
+    namespace 'local.shiyu.inboxlab'
+    compileSdk 36
+    defaultConfig {
+        applicationId 'local.shiyu.inboxlab'
+        minSdk 26
+        targetSdk 36
+        versionCode 1
+        versionName '1.0'
+    }
+    sourceSets.main.assets.srcDirs = [scenarioAssets]
+}
+tasks.named("preBuild").configure { dependsOn(syncScenarios) }

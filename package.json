@@ -1,0 +1,23 @@
+{
+  "name": "muse-draft-lab",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "verify": "node checks/verify.mjs",
+    "studio": "node studio/start.mjs",
+    "desktop": "npm --prefix studio/desktop start --",
+    "desktop:test": "npm --prefix studio/desktop test",
+    "desktop:verify": "npm --prefix studio/desktop run verify",
+    "desktop:android": "python3 -u studio/android-lab/run.py",
+    "desktop:android:verify": "python3 -u studio/android-lab/run.py --verify",
+    "studio:test": "node --test studio/test/domain.test.mjs studio/test/management.test.mjs",
+    "studio:browser": "node studio/test/browser.mjs"
+  },
+  "dependencies": {
+    "ws": "8.18.3"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.65.2"
+  }
+}

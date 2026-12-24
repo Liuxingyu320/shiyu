@@ -1,0 +1,16 @@
+{
+  "name": "shiyu-desktop",
+  "productName": "拾语",
+  "version": "0.2.0",
+  "private": true,
+  "main": "main.mjs",
+  "type": "module",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test test/*.test.mjs",
+    "verify": "electron test/isolation.mjs && electron test/verify.mjs && electron test/dual-window.mjs"
+  },
+  "devDependencies": {
+    "electron": "44.7.2"
+  }
+}

@@ -1,0 +1,77 @@
+[hidden] {display:none!important}
+body {display:grid;grid-template-rows:76px 1fr;height:100vh}
+header, .bar, #account, #back, .local, dt, .item h2, .foot, .recipient, #review {
+  display:flex;align-items:center;gap:10px
+}
+header {padding:0 24px;color:white;background:linear-gradient(110deg,#1a325b,#10203d)}
+h1 {font-size:17px;margin-left:12px;border-left:1px solid #fff3;padding-left:22px}
+#account {color:#e3edff;font-size:14px;max-width:45%}
+#account span {white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#back {padding:8px 13px 8px 9px;border:1px solid #ffffff50;border-radius:9px;margin-left:15px;gap:5px}
+#back:hover:not(:disabled) {background:#ffffff18;color:#fff}
+#back:focus-visible {outline-color:#aecaff}
+i[data-icon] {display:inline-flex;flex-shrink:0;align-items:center}
+main {display:grid;grid-template-columns:minmax(0,1fr) 324px;gap:20px;padding:24px;min-height:0}
+.surface {background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:0 3px 8px #263f6905;overflow:hidden}
+.bar {height:60px;padding:0 22px;border-bottom:1px solid var(--line)}
+.local,.foot,#welcome small,#practice small {color:var(--muted);font-size:13px}
+.bar>i,dt>i {color:var(--primary)}
+.local {gap:6px}
+#slot {height:calc(100% - 60px);display:grid;place-items:center;overflow:auto}
+#welcome {text-align:center;padding:14px;max-width:100%}
+#landscape {position:relative;max-width:100%;width:340px;margin:0 auto 30px}
+#landscape .waterside {display:block;border-radius:75px 75px 18px 18px;width:100%;height:auto;position:static}
+#landscape .postcard {position:absolute;display:flex;align-items:center;gap:10px;padding:9px 13px;background:white;box-shadow:0 5px 16px #20376621;border:1px solid #edf1f9;border-radius:16px 16px 16px 3px;left:-7px;top:18px}
+#landscape .postcard:after {content:"";width:67px;height:14px;border-top:4px solid #a2b9e7;border-bottom:4px solid #d5e0f9}
+#landscape .reply {position:absolute;bottom:-5px;right:-6px;padding:8px 19px;display:flex;background:#2556d8;color:white;border-radius:17px 17px 3px 17px;box-shadow:0 5px 12px #2544a233}
+#welcome h2 {font-size:21px;letter-spacing:.3px}
+#welcome p {font-size:14px;color:var(--muted);margin:11px 0 24px;line-height:1.9}
+#start {min-height:42px;padding-inline:24px}
+#welcome small {display:block;margin-top:14px;font-size:12px}
+aside {display:flex;flex-direction:column;gap:16px;overflow:auto}
+.item {padding:20px;flex-shrink:0}
+.item h2 {margin-bottom:14px}
+dt {font-weight:600;gap:8px}
+dt b {font-size:12px;color:var(--muted);font-weight:500}
+dd {margin:6px 0 0 26px}
+dt:not(:first-child) {margin-top:15px;padding-top:15px;border-top:1px solid var(--line)}
+dd,.item p,#review,.foot {font-size:13px;line-height:1.65;color:var(--muted)}
+#results {margin:12px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:8px 10px}
+#results li {font-size:12px;color:#096551;display:flex;align-items:center;gap:5px}
+#results li.fail, #warning {color:var(--red)}
+#check,#confirm,#stop {width:100%;margin-top:16px}
+.foot {font-size:12px;align-items:flex-start;padding:0 8px;gap:8px}
+.foot i {padding-top:1px}
+#warning {padding:3px 8px}
+.recipient {margin-bottom:12px;color:var(--muted);font-size:13px}
+.recipient b {color:var(--ink);font-size:15px}
+#practice .field {display:block;margin:16px 0 7px;font-size:13px;font-weight:600}
+#reply {display:block;resize:none;min-height:95px;width:100%;line-height:1.65}
+#choices,.manualActions {display:flex;align-items:center;justify-content:space-between}
+#choices {margin:5px 0 12px}
+#choices .btn,#selectPrompt {font-size:13px;gap:4px;padding:4px 0}
+#manualStep .field {margin:12px 0 6px}
+#manualStep textarea {display:block;width:100%;font-size:13px;line-height:1.5;resize:none;padding:8px}
+#instruction {background:var(--wash);color:var(--ink)}
+#returned {min-height:0;height:59px}
+#copyHint {margin-left:6px}
+#invalid {font-size:13px;line-height:1.5;margin-top:6px;color:var(--red)}
+.manualActions {margin-top:12px;gap:10px}
+#useManual {flex:1}
+#review {gap:7px;margin-top:5px;cursor:pointer}
+#review input {margin:0}
+#decision {text-align:center;margin-top:9px;font-size:12px}
+#decision.done {padding:12px 5px;color:#096551;font-size:14px;background:#e5f7ef;border-radius:10px;margin-top:15px}
+#stop {margin-top:12px}
+@media (max-width:1139px) {main {grid-template-columns:minmax(0,1fr) 292px}}
+@media (max-height:760px) {
+  aside {gap:12px}
+  .item {padding:15px 17px}
+  .item h2 {margin-bottom:10px}
+  dt:not(:first-child) {margin-top:12px;padding-top:12px}
+  #check {margin-top:12px}
+  #results {gap:5px}
+  #reply {height:96px}
+  #practice .field {margin-top:12px}
+  #choices {margin:4px 0}
+}

@@ -1,0 +1,32 @@
+node_modules/
+.gradle/
+android/.gradle/
+android/build/
+studio/android-lab/build/
+.DS_Store
+.runtime/
+__pycache__/
+.playwright-cli/
+
+# Local reports, screenshots and distribution archives
+/output/
+/results/
+/dist/*
+!/dist/MuseDraftLab.apk
+!/dist/拾语-安卓虚构信箱.apk
+
+# Local settings, signing material and user data
+.env
+.env.*
+!.env.example
+.npmrc
+local.properties
+*.jks
+*.keystore
+*.pem
+*.key
+*.p12
+*.log
+*.sqlite*
+*.db
+registry.json

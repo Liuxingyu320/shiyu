@@ -1,0 +1,14 @@
+{
+  "contacts": [
+    { "id": "lin", "name": "林夏", "mark": "夏" },
+    { "id": "zhou", "name": "周远", "mark": "远" }
+  ],
+  "turns": [
+    { "contact": "lin", "message": "周六一起去看展吗？", "reply": "好呀，周六见！🙂" },
+    { "contact": "zhou", "message": "我在东门，要等你一下吗？", "reply": "我在路上，10 分钟到。先谢谢你！" },
+    { "contact": "lin", "message": "展览的名字再发我一下？", "reply": "叫《看见·日常》。\n我们 14:30 在入口碰面。" },
+    { "contact": "zhou", "message": "票上写的优惠是多少？", "reply": "票上写着「立减 20%」，两张都能用。🎫" },
+    { "contact": "lin", "message": "散场后想去哪儿坐坐？", "reply": "去 No. 7 咖啡馆吧，靠窗那桌。☕️" },
+    { "contact": "zhou", "message": "能把两个入口分行写给我吗？", "reply": "入口 A：东门\n入口 B：西门  👩‍💻" }
+  ]
+}

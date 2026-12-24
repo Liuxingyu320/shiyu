@@ -1,0 +1,13 @@
+plugins { id 'com.android.application' version '8.13.0' }
+
+android {
+    namespace 'local.muse.draftlab'
+    compileSdk 36
+    defaultConfig {
+        applicationId 'local.muse.draftlab'
+        minSdk 26
+        targetSdk 33
+        versionCode 1
+        versionName '1.0'
+    }
+}

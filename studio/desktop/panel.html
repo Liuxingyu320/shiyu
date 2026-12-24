@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>拾语 · 单账号联调</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="/panel.css">
+  </head>
+  <body>
+    <header>
+      <div id="logo"></div>
+      <h1>单账号联调</h1>
+      <span class="grow"></span>
+      <div id="account"></div>
+      <button id="back"><i data-icon="left"></i>返回工作台</button>
+    </header>
+    <main>
+      <section class="surface">
+        <div class="bar">
+          <i data-icon="talk"></i>
+          <h2 id="source">他趣会话</h2>
+          <span id="link" class="pill">未连接</span>
+          <span class="grow"></span>
+          <span class="local"><i data-icon="lock"></i>仅本机</span>
+        </div>
+        <div id="slot">
+          <div id="welcome">
+            <div id="landscape" aria-hidden="true"></div>
+            <h2>先用一条虚构来信演练</h2>
+            <p>查看原文，修改回复，再核对收件人。<br>演练不登录平台，也不会发送消息。</p>
+            <button id="start" class="btn primary" disabled><i data-icon="play"></i>开始本地演练</button>
+            <small>一位测试联系人 · 约 1 分钟</small>
+          </div>
+        </div>
+      </section>
+      <aside>
+        <section class="surface item" id="platforms">
+          <h2>接入状态</h2>
+          <dl>
+            <dt><i data-icon="talk"></i>他趣<span class="grow"></span><b>待确认入口</b></dt>
+            <dd>自动读取私信需先取得平台许可，开放接口待确认。</dd>
+            <dt><i data-icon="spark"></i>Muse<span class="grow"></span><b>未调用</b></dt>
+            <dd>演练使用本地示例。真实拟稿需核实服务地区和授权。</dd>
+          </dl>
+        </section>
+        <section class="surface item" id="checkCard">
+          <h2>会话隔离<span class="grow"></span><span id="status" class="pill">未检查</span></h2>
+          <p>在两个独立的临时环境里检查存储、页面权限和退出后的清理。</p>
+          <ul id="results" hidden></ul>
+          <button id="check" class="btn outlined"><i data-icon="shield"></i>运行隔离自检</button>
+        </section>
+        <section class="surface item" id="practice" hidden>
+          <div id="draftStep">
+            <h2>回复核对<span class="grow"></span><span class="pill">演练</span></h2>
+            <div class="recipient">收件人<b>小雨</b><small>虚构联系人</small></div>
+            <p id="prompt">你可以直接写、填入本地示例，或手动带回本轮试写结果。</p>
+            <label class="field" for="reply">回复草稿</label>
+            <textarea rows="4" id="reply" placeholder="在这里写下回复…" maxlength="500" autocomplete="off"></textarea>
+            <div id="choices">
+              <button id="example" class="btn textbtn" title="只在草稿为空时可用"><i data-icon="writing"></i>填入示例回复</button>
+              <button id="manual" class="btn textbtn" title="只在草稿为空时可用"><i data-icon="spark"></i>Muse 手动试写</button>
+            </div>
+            <label id="review"><input type="checkbox" id="ack" disabled>已核对收件人、来信和回复</label>
+            <button class="btn primary" id="confirm" disabled>确认草稿</button>
+            <p id="decision" role="status">仅在此窗口预览，不会发送。</p>
+          </div>
+          <div id="manualStep" hidden>
+            <h2>Muse 手动试写<span class="grow"></span><span class="pill">未连接</span></h2>
+            <p>仅用虚构来信。请自行选择获准的 Muse 会话，试写可能消耗额度。</p>
+            <label for="instruction" class="field">1　复制指令，在 Muse 中试写</label>
+            <textarea id="instruction" readonly rows="5" spellcheck="false"></textarea>
+            <button id="selectPrompt" class="btn textbtn">选中指令</button>
+            <small id="copyHint"></small>
+            <label for="returned" class="field">2　粘贴整行回复，保留编号</label>
+            <textarea id="returned" rows="2" spellcheck="false" autocomplete="off" aria-describedby="invalid"></textarea>
+            <div id="invalid" role="alert" hidden></div>
+            <div class="manualActions">
+              <button id="cancelManual" class="btn outlined">返回</button>
+              <button id="useManual" class="btn primary" disabled>带回草稿</button>
+            </div>
+          </div>
+          <button class="btn outlined" id="stop">结束演练</button>
+        </section>
+        <div class="foot"><i data-icon="info"></i><span id="footnote">切换名额、暂停助手或退出时，临时会话将关闭。</span></div>
+        <div id="warning" role="alert" hidden></div>
+      </aside>
+    </main>
+    <script type="module" src="/panel.mjs"></script>
+  </body>
+</html>

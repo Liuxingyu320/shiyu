@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Muse · 双人草稿实验室</title><link rel="stylesheet" href="/style.css"></head>
+<body>
+<header><div class="brand"><span class="logo" aria-hidden="true"><i></i></span><b>Muse Mirror</b><span class="divider">/</span><span>草稿实验室</span></div>
+  <span class="connection" id="connection"><i></i>连接 Android</span></header>
+<main>
+  <div class="intro"><div><h1>双人草稿实验室</h1><p>接收模拟来信，将中文回复回填到对应的安卓输入框。</p></div>
+    <button id="demo" class="ghost" disabled>▷&nbsp; 运行六轮样例</button></div>
+  <div class="desk">
+    <section class="card screen-card"><div class="card-title"><h2>设备投屏</h2><span>Muse Mirror</span></div>
+      <div class="stage"><div class="phone"><img id="screen" alt="安卓模拟聊天界面的实时投屏"></div></div>
+      <div class="screen-foot"><span class="lamp"></span><span id="frameState">正在读取画面</span><a href="/api/frame" download="当前模拟来信.png">保存当前投屏</a></div>
+    </section>
+    <div class="right-col">
+      <section class="card"><div class="card-title"><h2>当前来信</h2><span id="step">— / 6</span></div>
+        <div class="contact-row" id="contacts" aria-label="查看模拟联系人"></div>
+        <p class="incoming" id="incoming" aria-live="polite">正在读取安卓会话…</p>
+        <div class="row spread"><div id="progress" aria-label="来信进度"></div><button id="next" class="text-button" disabled>下一条来信 →</button></div>
+      </section>
+      <section class="card"><div class="card-title"><h2>回复草稿</h2><span id="recipient">等待联系人</span></div>
+        <label class="sr" for="reply">要回填的中文回复</label>
+        <textarea id="reply" maxlength="500" rows="3" placeholder="输入回复，或粘贴 Muse 返回的一行「联系人｜来信｜回复」。"></textarea>
+        <div class="row spread actions"><button id="example" class="text-button" disabled>载入本轮样例</button>
+          <button id="fill" class="primary" disabled>回填至安卓草稿</button></div>
+        <p id="status" role="status">回填后停在发送前。</p>
+        <div class="readback"><div><b>安卓输入框回读</b><span id="draftOwner"></span></div><output id="actual">暂无草稿</output></div>
+      </section>
+      <section class="card log-card"><div class="card-title"><h2>本轮记录</h2><span id="sent">已发送 0 条</span></div>
+        <ol id="log"></ol><div class="row spread utility"><button id="prompt" class="text-button">复制 Muse 测试指令</button><button id="reset" class="text-button" disabled>重新开始</button></div>
+      </section>
+    </div>
+  </div>
+</main>
+<script type="module" src="/app.js"></script></body></html>

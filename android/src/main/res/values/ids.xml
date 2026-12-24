@@ -1,0 +1,6 @@
+<resources>
+    <item name="draft" type="id" />
+    <item name="recipient" type="id" />
+    <item name="send" type="id" />
+    <item name="incoming" type="id" />
+</resources>

@@ -1,0 +1,13 @@
+* {box-sizing:border-box}
+body {margin:0;color:#192741;height:100vh;background:#f5f8fe;display:flex;flex-direction:column;font:15px/1.55 -apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
+header,.line {display:flex;align-items:center;gap:12px}
+header {padding:18px 24px;background:white;border-bottom:1px solid #dfe6f1}
+small,footer {display:block;font-size:13px;color:#536682}
+main {flex:1;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:18px 7% 30px}
+.post {width:min(77%,470px);margin-bottom:22px}
+.waterside {width:100%;display:block;border-radius:16px;box-shadow:0 4px 14px #19376516}
+.line {align-items:flex-start;margin-top:24px;align-self:flex-start}
+.portrait {flex-shrink:0}
+p {margin:0;padding:14px 17px;border-radius:4px 17px 17px 17px;background:white;border:1px solid #dfe6f1}
+footer {text-align:center;padding:15px}
+@media (max-height:520px) {.post{width:320px;margin-bottom:16px}main{padding:12px 6%}.line{margin-top:14px}}
